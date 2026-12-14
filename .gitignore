@@ -1,0 +1,21 @@
+# Local environment and configuration
+/.venv/
+/.vscode/
+/.env
+/.env.local
+/configs/local/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local data and generated artifacts
+/data/
+/artifacts/
+/runs/
+/logs/
+checkpoints/
+*.weights.h5
+slurm-*.out
+slurm_*.out
